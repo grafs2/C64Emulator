@@ -1,0 +1,27 @@
+[package]
+name = "c64emu"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+default-run = "c64emu"
+description = "A simple Commodore 64 emulator (weekend project)"
+
+[features]
+default = ["gui"]
+gui = ["dep:minifb", "dep:cpal"]
+
+[dependencies]
+minifb = { version = "0.27", optional = true }
+cpal = { version = "0.15", optional = true }
+
+[[bin]]
+name = "c64emu"
+path = "src/main.rs"
+required-features = ["gui"]
+
+[[bin]]
+name = "cputest"
+path = "src/bin/cputest.rs"
+
+[profile.release]
+debug = false

@@ -1,0 +1,23 @@
+/target
+
+# Copyrighted ROMs, games and music: never commit these.
+# Only the README in each folder is tracked.
+/roms/*
+!/roms/README.md
+/CartridgeGames/*
+!/CartridgeGames/README.md
+/Disks/*
+!/Disks/README.md
+*.crt
+*.d64
+*.d81
+*.g64
+*.t64
+*.tap
+*.prg
+*.sid
+
+# Local screenshots and output of the boottest tool
+/*.png
+*.ppm
+*.wav
